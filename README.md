@@ -15,8 +15,8 @@ Looking for a 6-month PFE starting January 2027 in Tunisia.
 | [Tunisian Plate Recognition](https://github.com/Wiem-rhouma/plate-recognition) | Automatic license plate recognition pipeline combining vehicle detection, plate detection and OCR for Tunisian license plates. | Python, YOLO, Faster R-CNN, CRNN, OpenCV, Flask |
 | [OceanPulse](https://github.com/Wiem-rhouma/OceanPulse) | End-to-end Lakehouse built on Global Fishing Watch data, implementing Bronze/Silver/Gold architecture, incremental ingestion, data quality, business aggregates and advanced Delta Lake operations. | Python, Delta Lake, SeaweedFS, Docker, S3-compatible Storage, SQL |
 | [AdventureWorks Data Warehouse](https://github.com/Wiem-rhouma/datawarehouse_fabric) | Medallion architecture data warehouse developed during my Data Engineering internship at Biware Consulting. | Microsoft Fabric, PySpark, dbt, SQL Server, Power BI |
-| SepsisGuard | Early sepsis prediction using machine learning models trained on 1.55M clinical records. Best model: ROC-AUC 0.80, recall 0.70. | Python, XGBoost, Scikit-learn |
-| DNA / SNP Analysis | Population genetics analysis of 995 individuals across 7 populations using PCA, K-means clustering and FST. | Python, PCA, K-means |
+| [SepsisGuard – Early Sepsis Prediction](https://github.com/Wiem-rhouma/SepsisGuard-Early-Sepsis-Prediction-ML) | Early sepsis prediction using machine learning models trained on 1.55M clinical records. Best model: ROC-AUC 0.80, recall 0.70. | Python, XGBoost, Scikit-learn |
+| [DNA / SNP Analysis](https://github.com/Wiem-rhouma/dna-unsupervised-analysis) | Unsupervised population genetics analysis of 995 individuals across 7 populations using PCA, K-means clustering and FST. | Python, PCA, K-means |
 
 ## Skills
 
