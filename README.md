@@ -6,16 +6,31 @@ Looking for a 6-month PFE starting January 2027 in Tunisia.
 
 ## Featured projects
 
+## Featured Projects
+
 | Project | What it is | Stack |
 |---|---|---|
-| [AdventureWorks Data Warehouse](https://github.com/Wiem-rhouma/datawarehouse_fabric) | Medallion warehouse built during my internship at Biware Consulting: dbt models, local pipeline, Prophet forecast | Fabric, PySpark, dbt, SQL Server |
-| [SepsisGuard](https://github.com/Wiem-rhouma/SepsisGuard-Early-Sepsis-Predi) | Early sepsis prediction: 4 models on 1.55M clinical records (1.8% sepsis). Best model: ROC-AUC 0.80, recall 0.70 | Python, XGBoost, Scikit-learn |
-| [DNA / SNP analysis](https://github.com/Wiem-rhouma/dna-unsupervised-analysis) | 995 individuals, 7 populations: PCA, K-means (5 clusters), FST | Python, PCA, K-means |
+| [QueryAgent](https://github.com/Wiem-rhouma/QueryAgent) | LLM-powered Text-to-SQL assistant with schema-aware RAG, PostgreSQL querying and adaptive query generation. | Python, FastAPI, Groq, Vanna AI, ChromaDB, PostgreSQL |
+| [Arabizi StudyMate](https://github.com/Wiem-rhouma/Arabizi-StudyMate) | Conversational study companion designed around Tunisian Arabizi and student learning support. | Python, NLP, Machine Learning |
+| [Tunisian Plate Recognition](https://github.com/Wiem-rhouma/plate-recognition) | Automatic license plate recognition pipeline combining vehicle detection, plate detection and OCR for Tunisian license plates. | Python, YOLO, Faster R-CNN, CRNN, OpenCV, Flask |
+| [OceanPulse](https://github.com/Wiem-rhouma/OceanPulse) | End-to-end Lakehouse built on Global Fishing Watch data, implementing Bronze/Silver/Gold architecture, incremental ingestion, data quality, business aggregates and advanced Delta Lake operations. | Python, Delta Lake, SeaweedFS, Docker, S3-compatible Storage, SQL |
+| [AdventureWorks Data Warehouse](https://github.com/Wiem-rhouma/datawarehouse_fabric) | Medallion architecture data warehouse developed during my Data Engineering internship at Biware Consulting. | Microsoft Fabric, PySpark, dbt, SQL Server, Power BI |
+| SepsisGuard | Early sepsis prediction using machine learning models trained on 1.55M clinical records. Best model: ROC-AUC 0.80, recall 0.70. | Python, XGBoost, Scikit-learn |
+| DNA / SNP Analysis | Population genetics analysis of 995 individuals across 7 populations using PCA, K-means clustering and FST. | Python, PCA, K-means |
 
 ## Skills
 
-Python, SQL, Microsoft Fabric, Apache Spark, dbt, Power BI, Machine Learning, LLM/RAG
+## Skills
 
+**Programming:** Python, SQL
+
+**Data Engineering:** Microsoft Fabric, Apache Spark, PySpark, dbt, SQL Server
+
+**AI & Machine Learning:** Machine Learning, Deep Learning, NLP, Computer Vision, YOLO, CRNN
+
+**Generative AI:** LLMs, RAG, Text-to-SQL, Vanna AI, FastAPI
+
+**Data Visualization:** Power BI, DAX
 ## Contact
 
 [LinkedIn](https://linkedin.com/in/wiemrhouma) | rhoumawiemm@gmail.com
